@@ -1,0 +1,10 @@
+### GET request to example server
+GET http://localhost:8080/api/products/search?query=1
+Version: 2
+
+<> 2025-08-28T230523.200.json
+<> 2025-08-28T230508.200.json
+<> 2025-08-28T230435.400.json
+<> 2025-08-28T230401.400.json
+
+###
